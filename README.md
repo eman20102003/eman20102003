@@ -1,13 +1,6 @@
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=40&duration=3000&pause=1200&color=7F77DD&vCenter=true&width=600&height=60&lines=Eman+Oudaa;Full-Stack+Developer;Applied+AI+%26+Automation" alt="Eman Oudaa" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=800&size=46&duration=1&pause=100000&color=D4537E&vCenter=true&width=600&height=70&lines=Eman+Oudaa" alt="Eman Oudaa" />
 
-<br />
 
-![Graduate](https://img.shields.io/badge/Software%20Development%20Graduate-534AB7?style=for-the-badge)
-![GPA](https://img.shields.io/badge/GPA-90.5%2F100-7F77DD?style=for-the-badge)
-![Location](https://img.shields.io/badge/Gaza%2C%20Palestine-D4537E?style=for-the-badge)
-![Open](https://img.shields.io/badge/Open%20to-Full--time%20%7C%20Internship%20%7C%20Contract-F0997B?style=for-the-badge)
-
-<br />
 
 ### About
 
@@ -15,7 +8,7 @@ Software Development graduate from the **Islamic University of Gaza** (B.Sc., GP
 
 I love building web apps that solve real problems and automating the boring stuff. I learn by building, and I teach what I learn.
 
-I speak **Arabic** (native), **English** (B2) and **Turkish** (B2).
+
 
 <br />
 
