@@ -4,13 +4,15 @@
 
 ### 💜 About
 
-Software Development graduate from the **Islamic University of Gaza** (B.Sc., GPA **90.5/100**) and a full-stack developer focused on **AI-powered automation** and web applications.I love building web apps that solve real problems and automating the boring stuff. I learn by building, and I teach what I learn.
+Software Development graduate from the **Islamic University of Gaza** (B.Sc., GPA **90.5/100**) and a full-stack developer focused on **AI-powered automation** and web applications.
+I love building web apps that solve real problems and automating the boring stuff. I learn by building, and I teach what I learn.
 
 <br />
 
 <div align="center">
-  
+
 ## Toolbox
+
 ![OpenAI](https://img.shields.io/badge/OpenAI%20API-AFA9EC?style=flat-square&logo=openai&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-F0997B?style=flat-square&logo=n8n&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-85B7EB?style=flat-square&logo=python&logoColor=white)
@@ -32,10 +34,14 @@ Software Development graduate from the **Islamic University of Gaza** (B.Sc., GP
 
 ## Activity
 
+<p align="center">
+  <img height="190" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=eman20102003&show_icons=true&hide_border=true&bg_color=00000000&title_color=7F77DD&icon_color=D4537E&text_color=888780" />
+  <img height="190" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eman20102003&layout=compact&hide_border=true&bg_color=00000000&title_color=7F77DD&text_color=888780" />
+</p>
 
 <img src="https://streak-stats.demolab.com/?user=eman20102003&hide_border=true&background=00000000&stroke=7F77DD&ring=D4537E&fire=D4537E&currStreakLabel=7F77DD&sideLabels=888780&currStreakNum=888780&sideNums=888780&dates=888780" />
-<br />
-<br />
+
+<br /><br />
 
 ## Let's build something
 
