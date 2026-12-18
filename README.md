@@ -1,4 +1,6 @@
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=800&size=46&duration=1&pause=100000&color=D4537E&vCenter=true&width=600&height=70&lines=Eman+Oudaa" alt="Eman Oudaa" />
+<h4>Eman Oudaa</h4>
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&duration=3000&pause=1200&color=D4537E&vCenter=true&width=500&height=30&lines=Full-Stack+Developer;Applied+AI+%26+Automation" alt="roles" />
 
 
 
