@@ -1,9 +1,15 @@
 <h3>Eman Oudaa</h3>
+
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&duration=3000&pause=1200&color=D4537E&vCenter=true&width=500&height=30&lines=Full-Stack+Developer;Applied+AI+%26+Automation" alt="roles" />
+
 ### 💜 About
+
 Software Development graduate from the **Islamic University of Gaza** (B.Sc., GPA **90.5/100**) and a full-stack developer focused on **AI-powered automation** and web applications.I love building web apps that solve real problems and automating the boring stuff. I learn by building, and I teach what I learn.
+
 <br />
+
 <div align="center">
+  
 ## Toolbox
 ![OpenAI](https://img.shields.io/badge/OpenAI%20API-AFA9EC?style=flat-square&logo=openai&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-F0997B?style=flat-square&logo=n8n&logoColor=white)
@@ -21,11 +27,19 @@ Software Development graduate from the **Islamic University of Gaza** (B.Sc., GP
 ![Git](https://img.shields.io/badge/Git-C9A0DC?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-85B7EB?style=flat-square&logo=githubactions&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-F5C4B3?style=flat-square&logo=postman&logoColor=black)
+
 <br />
+
 ## Activity
+
+
 <img src="https://streak-stats.demolab.com/?user=eman20102003&hide_border=true&background=00000000&stroke=7F77DD&ring=D4537E&fire=D4537E&currStreakLabel=7F77DD&sideLabels=888780&currStreakNum=888780&sideNums=888780&dates=888780" />
-<br /><br />
+<br />
+<br />
+
 ## Let's build something
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-eman--dev-7F77DD?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/eman-dev)
 [![Email](https://img.shields.io/badge/Email-emanoudaa10%40gmail.com-D4537E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emanoudaa10@gmail.com)
+
 </div>
