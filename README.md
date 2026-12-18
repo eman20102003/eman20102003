@@ -1,16 +1,12 @@
-<h4>Eman Oudaa</h4>
+<h2>💜 Eman Oudaa</h2>
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&duration=3000&pause=1200&color=D4537E&vCenter=true&width=500&height=30&lines=Full-Stack+Developer;Applied+AI+%26+Automation" alt="roles" />
 
-
-
-### About
+### 💜 About
 
 Software Development graduate from the **Islamic University of Gaza** (B.Sc., GPA **90.5/100**) and a full-stack developer focused on **AI-powered automation** and web applications.
 
 I love building web apps that solve real problems and automating the boring stuff. I learn by building, and I teach what I learn.
-
-
 
 <br />
 
