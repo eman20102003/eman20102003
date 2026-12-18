@@ -1,46 +1,19 @@
-<h1 align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1200&color=7F77DD&vCenter=true&width=500&lines=Eman+Oudaa;Web+%C2%B7+AI+%C2%B7+Automation" alt="Eman Oudaa" />
-</h1>
+<div align="center">
 
-**Web · AI · Automation** | Gaza, Palestine 🇵🇸
+# Eman Oudaa
 
-<br />
+**Full-Stack Developer · AI & Automation**
+Gaza, Palestine 🇵🇸
 
-## About me
+Software development graduate who loves building web apps that solve real problems,
+AI-powered tools, and automating the boring stuff.
+Teaching what I learn, and learning from every project.
 
-```yaml
-role:      Software Development Graduate · Full-Stack Developer
-love:      Building web apps that solve real problems
-into:      AI-powered tools and automating the boring stuff
-mindset:   Teaching what I learn, and learning from every project
-languages: Arabic · English · Turkish
-```
+`Arabic` · `English` · `Turkish`
 
-<br />
+</div>
 
-## Projects
-
-> ### Grade+
-> **The problem:** Grading takes hours, and every school uses a different platform.
-> **What I built:** Describe the grading rules in plain language and AI generates the logic, on top of the tools teachers already use. Results matched manual calculations in every test.
-> `JavaScript` `Laravel` `n8n` `GPT-4` `Google Sheets`
-
-> ### Athar
-> **The problem:** Arabic readers deserve a smooth, modern reading experience.
-> **What I built:** A book store and in-browser reader with notes, highlights, secure payments and an AI chat assistant.
-> `React` `Node.js` `MongoDB` `Stripe` `OpenAI`
-
-> ### E-Commerce Store
-> **The problem:** Small shops need a complete online store.
-> **What I built:** Catalog, cart, checkout, order management and customer reviews, with admin and user roles.
-> `Laravel` `JavaScript`
-
-> ### Library Microservices
-> **The problem:** Big apps get hard to change.
-> **What I built:** Five independent services with their own databases, connected through events and deployed with automated pipelines.
-> `REST` `Kafka` `GitHub Actions` `Java`
-
-<br />
+---
 
 ## Toolbox
 
